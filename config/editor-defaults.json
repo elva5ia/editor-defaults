@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "base": {
+    "charset": "utf-8",
+    "end_of_line": "lf",
+    "insert_final_newline": true,
+    "trim_trailing_whitespace": true,
+    "indent_style": "space",
+    "indent_size": 2,
+    "max_line_length": 100
+  },
+  "overrides": {
+    "python": {
+      "indent_size": 4,
+      "max_line_length": 88
+    },
+    "go": {
+      "indent_style": "tab",
+      "indent_size": 1
+    },
+    "make": {
+      "indent_style": "tab",
+      "indent_size": 1,
+      "trim_trailing_whitespace": false
+    },
+    "markdown": {
+      "trim_trailing_whitespace": false,
+      "max_line_length": 100
+    },
+    "shell": {
+      "indent_size": 2,
+      "switch_case_indent": true
+    },
+    "rust": {
+      "indent_size": 4
+    },
+    "solidity": {
+      "indent_size": 4,
+      "max_line_length": 120
+    }
+  }
+}
